@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@vue/cli-service": "^5.0.9",
+    "axios": "^1.13.2",
+    "semantic-ui-css": "^2.5.0",
+    "vue-router": "^4.6.3"
+  },
+  "scripts": {
+    "dev": "vite",
+    "serve": "vue-cli-service serve"
+  }
+}
